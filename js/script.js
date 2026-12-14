@@ -261,6 +261,7 @@ function setCookie(name, value, days) {
 }
 
 
+
 // Check the saved preference
 function checkCookie() {
 
@@ -301,9 +302,13 @@ function checkCookie() {
 
             else if (savedCategory === "General Web Page") {
                 welcomePopup.style.display = "none";
+
                 window.scrollTo({
                     top: 0,
                     behavior: "smooth"
+                });
+            }
+
         });
 
     }
