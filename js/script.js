@@ -270,7 +270,19 @@ function checkCookie() {
         const continueButton = welcomePopup.querySelector(".continue-button");
 
         continueButton.addEventListener("click", function () {
-            welcomePopup.style.display = "none";
+
+            if (savedCategory === "Bathroom Furniture") {
+                window.location.href = "bathroom-furniture.html";
+            }
+
+            else if (savedCategory === "Floor & Wall Tiles") {
+                window.location.href = "floor-wall-tiles.html";
+            }
+
+            else if (savedCategory === "Wood & Parquet") {
+                window.location.href = "wood-parquet.html";
+            }
+
         });
 
     }
