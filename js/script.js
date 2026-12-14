@@ -290,47 +290,81 @@ function checkCookie() {
 }
 
 
-// Select a category
+// Select a category and continue
 const welcomePopup = document.getElementById("welcome-popup");
 
 if (welcomePopup) {
-
-    checkCookie();
 
     const categoryButtons = welcomePopup.querySelectorAll(
         "[data-category]"
     );
 
+    const continueButton = document.getElementById("welcome-continue");
+
+    const rememberPreference = document.getElementById(
+        "remember-preference"
+    );
+
+    let selectedCategory = null;
+
+    // Select a category
     categoryButtons.forEach(function (button) {
 
         button.addEventListener("click", function () {
 
-            const category = button.dataset.category;
+            categoryButtons.forEach(function (item) {
+                item.classList.remove("selected");
+            });
 
-            const rememberPreference = document.getElementById(
-                "remember-preference"
-            );
+            button.classList.add("selected");
 
-            // Save the preference only if the checkbox is selected
-            if (rememberPreference && rememberPreference.checked) {
-                setCookie("preferredCategory", category, 30);
-            }
+            selectedCategory = button.dataset.category;
 
-            if (category === "Bathroom Furniture") {
-                window.location.href = "bathroom-furniture.html";
-            }
-
-            else if (category === "Floor & Wall Tiles") {
-                window.location.href = "floor-wall-tiles.html";
-            }
-
-            else if (category === "Wood & Parquet") {
-                window.location.href = "wood-parquet.html";
-            }
+            continueButton.disabled = false;
 
         });
 
     });
+
+
+    // Continue to the selected category
+    continueButton.addEventListener("click", function () {
+
+        if (!selectedCategory) return;
+
+        if (rememberPreference.checked) {
+            setCookie("preferredCategory", selectedCategory, 30);
+        }
+
+        if (selectedCategory === "Bathroom Furniture") {
+            window.location.href = "bathroom-furniture.html";
+        }
+
+        else if (selectedCategory === "Floor & Wall Tiles") {
+            window.location.href = "floor-wall-tiles.html";
+        }
+
+        else if (selectedCategory === "Wood & Parquet") {
+            window.location.href = "wood-parquet.html";
+        }
+
+    });
+
+
+    // Show popup after the user starts scrolling
+    function showWelcomePopup() {
+
+        if (window.scrollY < 100) return;
+
+        checkCookie();
+
+        welcomePopup.style.display = "flex";
+
+        window.removeEventListener("scroll", showWelcomePopup);
+
+    }
+
+    window.addEventListener("scroll", showWelcomePopup);
 
 }
 
