@@ -330,25 +330,33 @@ if (welcomePopup) {
     // Continue to the selected category
     continueButton.addEventListener("click", function () {
 
-        if (!selectedCategory) return;
+    if (!selectedCategory) return;
 
-        if (rememberPreference.checked) {
-            setCookie("preferredCategory", selectedCategory, 30);
-        }
+    if (rememberPreference.checked) {
+        setCookie("preferredCategory", selectedCategory, 30);
+    }
 
-        if (selectedCategory === "Bathroom Furniture") {
-            window.location.href = "bathroom-furniture.html";
-        }
+    if (selectedCategory === "Bathroom Furniture") {
+        window.location.href = "bathroom-furniture.html";
+    }
 
-        else if (selectedCategory === "Floor & Wall Tiles") {
-            window.location.href = "floor-wall-tiles.html";
-        }
+    else if (selectedCategory === "Floor & Wall Tiles") {
+        window.location.href = "floor-wall-tiles.html";
+    }
 
-        else if (selectedCategory === "Wood & Parquet") {
-            window.location.href = "wood-parquet.html";
-        }
+    else if (selectedCategory === "Wood & Parquet") {
+        window.location.href = "wood-parquet.html";
+    }
 
-    });
+    else if (selectedCategory === "General Web Page") {
+        welcomePopup.style.display = "none";
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+
+});
 
 
     // Show popup after the user starts scrolling
