@@ -202,3 +202,123 @@ if (reviewsTrack && reviewsNext && reviewsPrev) {
     updateReviewsCarousel();
 
 }
+
+
+
+/* =================================
+   WELCOME POPUP AND COOKIES
+================================= */
+
+// Read a cookie by name
+function getCookie(name) {
+
+    const cookies = document.cookie.split("; ");
+
+    for (let cookie of cookies) {
+
+        const [key, value] = cookie.split("=");
+
+        if (key === name) {
+            return decodeURIComponent(value);
+        }
+
+    }
+
+    return null;
+}
+
+
+// Create a cookie
+function setCookie(name, value, days) {
+
+    const date = new Date();
+
+    date.setTime(
+        date.getTime() + (days * 24 * 60 * 60 * 1000)
+    );
+
+    document.cookie =
+        name + "=" + encodeURIComponent(value) +
+        "; expires=" + date.toUTCString() +
+        "; path=/; SameSite=Lax";
+
+}
+
+
+// Check the saved preference
+function checkCookie() {
+
+    const savedCategory = getCookie("preferredCategory");
+
+    const welcomePopup = document.getElementById("welcome-popup");
+
+    if (!welcomePopup) return;
+
+    if (savedCategory) {
+
+        welcomePopup.innerHTML = `
+            <div class="welcome-box">
+                <h2>Welcome back!</h2>
+                <p>Ready to continue exploring ${savedCategory}?</p>
+
+                <button type="button" class="continue-button">
+                    Continue browsing
+                </button>
+            </div>
+        `;
+
+        const continueButton = welcomePopup.querySelector(".continue-button");
+
+        continueButton.addEventListener("click", function () {
+            welcomePopup.style.display = "none";
+        });
+
+    }
+
+}
+
+
+// Select a category
+const welcomePopup = document.getElementById("welcome-popup");
+
+if (welcomePopup) {
+
+    checkCookie();
+
+    const categoryButtons = welcomePopup.querySelectorAll(
+        "[data-category]"
+    );
+
+    categoryButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const category = button.dataset.category;
+
+            const rememberPreference = document.getElementById(
+                "remember-preference"
+            );
+
+            // Save the preference only if the checkbox is selected
+            if (rememberPreference && rememberPreference.checked) {
+                setCookie("preferredCategory", category, 30);
+            }
+
+            if (category === "Bathroom Furniture") {
+                window.location.href = "bathroom-furniture.html";
+            }
+
+            else if (category === "Floor & Wall Tiles") {
+                window.location.href = "floor-wall-tiles.html";
+            }
+
+            else if (category === "Wood & Parquet") {
+                window.location.href = "wood-parquet.html";
+            }
+
+        });
+
+    });
+
+}
+
