@@ -43,42 +43,58 @@ if (collectionCarousel) {
 
     function startActiveSlide() {
 
-        clearTimeout(slideTimer);
+    clearTimeout(slideTimer);
 
-        const activeSlide = collectionCarousel.querySelector(
-            ".carousel-item.active"
-        );
+    const activeSlide = collectionCarousel.querySelector(
+        ".carousel-item.active"
+    );
 
-        if (!activeSlide) return;
+    if (!activeSlide) return;
 
-        const video = activeSlide.querySelector("video");
+    const video = activeSlide.querySelector("video");
 
-        if (video) {
+    if (video) {
 
-            video.currentTime = 0;
+        video.pause();
+        video.currentTime = 0;
+        video.muted = true;
+        video.playsInline = true;
 
-            const playVideo = function () {
-                video.play().catch(function (error) {
-                    console.log("Video playback error:", error);
-                });
-            };
+        const playVideo = function () {
 
-            if (video.readyState >= 2) {
-                playVideo();
-            } else {
-                video.addEventListener("canplay", playVideo, {
-                    once: true
-                });
-            }
+            video.play().then(function () {
 
+                console.log("Video started successfully");
+
+            }).catch(function (error) {
+
+                console.log("Video playback error:", error);
+
+                // Fallback: avoid blocking the carousel
+                slideTimer = setTimeout(function () {
+                    carousel.next();
+                }, 5000);
+
+            });
+
+        };
+
+        if (video.readyState >= 2) {
+            playVideo();
         } else {
-
-            slideTimer = setTimeout(function () {
-                carousel.next();
-            }, 4000);
-
+            video.addEventListener("canplay", playVideo, {
+                once: true
+            });
         }
+
+    } else {
+
+        slideTimer = setTimeout(function () {
+            carousel.next();
+        }, 4000);
+
     }
+}
 
 
     // Stop timers and videos before changing slide
@@ -283,6 +299,11 @@ function checkCookie() {
                 window.location.href = "wood-parquet.html";
             }
 
+            else if (savedCategory === "General Web Page") {
+                welcomePopup.style.display = "none";
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
         });
 
     }
