@@ -1,0 +1,61 @@
+
+/* General presentation style */
+.reveal {
+  color: #31352F;
+  font-family: Arial, sans-serif;
+}
+
+.reveal .slides section {
+  font-size: 0.85em;
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  color: #31352F;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.reveal h2 {
+  border-bottom: 3px solid #B96545;
+  padding-bottom: 12px;
+  margin-bottom: 28px;
+}
+
+.reveal strong {
+  color: #B96545;
+}
+
+.reveal a {
+  color: #B96545;
+}
+
+.reveal ul li,
+.reveal ol li {
+  margin-bottom: 10px;
+}
+
+.reveal table {
+  font-size: 0.85em;
+}
+
+.reveal img {
+  border: none;
+  box-shadow: none;
+}
+
+/* Cream beige background */
+.reveal-viewport {
+  background: #F5F1E8;
+}
+
+.reveal .slides {
+  background: #F5F1E8;
+}
+
+.reveal .slide-background {
+  background: #F5F1E8;
+}
+

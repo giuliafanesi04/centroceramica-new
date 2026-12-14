@@ -1,0 +1,200 @@
+
+---
+title: "Centro Ceramica"
+subtitle: "Website Redesign"
+author: "Giulia Fanesi"
+format:
+  revealjs:
+    theme: beige
+    slide-number: true
+    progress: true
+    center: false
+    transition: fade
+    width: 1280
+    height: 720
+    navigation-mode: linear
+    controls: true
+    css: presentation.css
+---
+
+## Project overview
+
+Centro Ceramica is an Italian company
+based in Monteprandone, in the Marche region in Italy,
+specialising in flooring, wall coverings and
+bathroom furniture.
+
+The project involves redesigning the
+company's existing website to create a
+more modern, attractive and user-friendly
+digital presence.
+
+---
+
+## Website structure
+
+The website is organised into five main sections:
+
+| Section | Content |
+|:--|:--|
+| Home | Company introduction and collections |
+| Flooring & Wall Coverings | Tiles and surface materials |
+| Bathroom Furniture | Bathroom furniture and solutions |
+| Wood & Parquet | Wood-effect surfaces and parquet |
+| Contact Us | Contact details and opening hours |
+
+
+
+The navigation is designed to provide
+a simple and intuitive browsing experience.
+
+---
+
+## Initial idea and planning
+
+The project started with a hand-drawn
+sketch of the website's possible new layout.
+
+
+From the beginning, I had one main
+objective in mind:
+
+**Encourage customers to visit the
+physical showroom and experience
+the materials in person.**
+
+
+The initial planning focused on:
+
+- Improving the existing website structure.
+- Creating a modern and attractive design.
+- Highlighting the company's products.
+- Promoting the in-store experience.
+
+---
+
+## From class notes to Code
+
+To start developing the website, I
+reviewed my notes from the Web
+Communication lessons.
+
+
+The notes helped me understand and apply
+the basic concepts needed to build the
+HTML and CSS structure.
+
+---
+
+### Colour Palette
+
+I developed a colour palette to give
+Centro Ceramica a modern, elegant and
+visually appealing identity.
+
+![](colour-palette.png){width=85%}
+
+I chose neutral backgrounds and warm accents, 
+together with large images and videos to showcase materials.
+
+---
+
+## Tools and Technologies
+
+I used several tools and technologies 
+throughout the development process.
+
+### Development Environment
+
+- **Visual Studio Code:** editing HTML, CSS, JavaScript and QMD files.
+- **Terminal:** running commands and rendering the Quarto presentation.
+- **Git and GitHub:** version control and project deployment.
+
+### Frameworks and Resources
+
+- **Bootstrap:** responsive components and layout utilities.
+- **Bootstrap Icons:** visual icons and interface elements.
+- **Quarto and Reveal.js:** creating the technical presentation.
+
+### Documentation and Learning Resources
+
+- **W3Schools – in particular Bootstrap 5 Grid:** reference for learning 
+how to organise content into responsive columns using Bootstrap.
+
+[W3Schools – Bootstrap 5 Grid Examples](https://www.w3schools.com/bootstrap5/bootstrap_grid_examples.php)
+
+---
+
+## Interactive features
+
+I also added several interactive elements 
+to improve the user experience, for example:
+
+- Responsive navigation menu
+- Dropdown navigation on desktop.
+- Hamburger menu on mobile devices.
+- Image and video carousels.
+- JavaScript interactions.
+- Cookie notification.
+- Links to social media and Google Maps.
+
+These features make the website more
+dynamic and easier to navigate.
+
+---
+
+## Testing and Validation
+
+Testing was essential to identify
+and correct issues during development.
+
+### Validation and Debugging
+
+- HTML code checked using the [W3C Validator](https://validator.w3.org/).
+- Responsive layout tested on different screens.
+- Navigation links and buttons checked.
+- Images and videos tested across pages.
+- JavaScript functionality tested and debugged.
+
+
+---
+
+## Challenges 
+
+During development, I encountered
+different technical challenges that
+required testing and problem-solving.
+
+### Main Challenges
+
+- Adjusting image display across
+  different screen sizes.
+- Managing video timing in the carousels.
+- Fixing navigation issues on mobile devices.
+- Improving the consistency of page layouts.
+
+---
+
+## AI Use and Acknowledgements
+
+### AI Assistance
+
+ChatGPT was used as a support tool
+throughout the development process.
+
+It helped with translating words and 
+technical terms I was not familiar with,
+finding solutions to technical problems 
+(for example I couldn't get the videos 
+to display properly on mobile devices), 
+and brainstorming design and content ideas.
+
+---
+
+## Thank You!
+
+Web Communication Final Project
+
+Giulia Fanesi · 2026
+
+
