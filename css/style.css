@@ -1575,6 +1575,7 @@ a.button:visited {
     position: fixed;
     inset: 0;
     background-color: rgba(49, 53, 47, 0.75);
+    outline: 5px solid red;
     display: flex;
     justify-content: center;
     align-items: center;
