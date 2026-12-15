@@ -300,7 +300,7 @@ function checkCookie() {
                 window.location.href = "wood-parquet.html";
             }
 
-            else if (savedCategory === "General Web Page") {
+            else if (savedCategory === "Homepage") {
                 welcomePopup.style.display = "none";
 
                 window.scrollTo({
@@ -374,7 +374,7 @@ if (welcomePopup) {
         window.location.href = "wood-parquet.html";
     }
 
-    else if (selectedCategory === "General Web Page") {
+    else if (selectedCategory === "Homepage") {
         welcomePopup.style.display = "none";
         window.scrollTo({
             top: 0,
