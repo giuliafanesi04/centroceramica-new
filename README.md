@@ -1,5 +1,3 @@
-## giuliafanesi04.github.io-centroceramica-new
-
 # Centro Ceramica – Website Redesign
 
 This project is a redesign of the official website of **Centro Ceramica**, a showroom specialized in flooring, wall coverings and bathroom furniture, located in Monteprandone, Italy.
