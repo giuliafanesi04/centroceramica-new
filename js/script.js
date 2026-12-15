@@ -355,9 +355,7 @@ if (welcomePopup) {
 
     // Continue to the selected category
     continueButton.addEventListener("click", function () {
-
     if (!selectedCategory) return;
-
     if (rememberPreference.checked) {
         setCookie("preferredCategory", selectedCategory, 30);
     }
@@ -375,12 +373,17 @@ if (welcomePopup) {
     }
 
     else if (selectedCategory === "Homepage") {
-        welcomePopup.style.display = "none";
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
+
+    welcomePopup.style.display = "none";
+
+    window.removeEventListener("scroll", showWelcomePopup);
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
 
 });
 
@@ -388,17 +391,15 @@ if (welcomePopup) {
     // Show popup after the user starts scrolling
     function showWelcomePopup() {
 
-        if (window.scrollY < 100) return;
+    if (window.scrollY < 100) return;
 
-        checkCookie();
+    checkCookie();
 
-        welcomePopup.style.display = "flex";
+    welcomePopup.style.display = "flex";
 
-        window.removeEventListener("scroll", showWelcomePopup);
+    window.removeEventListener("scroll", showWelcomePopup);
 
-    }
-
-    window.addEventListener("scroll", showWelcomePopup);
+}   
 
 }
 
