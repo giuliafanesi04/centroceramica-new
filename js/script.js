@@ -391,15 +391,16 @@ if (welcomePopup) {
     // Show popup after the user starts scrolling
     function showWelcomePopup() {
 
-    if (window.scrollY < 100) return;
+        if (window.scrollY < 100) return;
 
-    checkCookie();
+        checkCookie();
 
-    welcomePopup.style.display = "flex";
+        welcomePopup.style.display = "flex";
 
-    window.removeEventListener("scroll", showWelcomePopup);
-
-}   
+         window.removeEventListener("scroll", showWelcomePopup);
 
 }
 
+window.addEventListener("scroll", showWelcomePopup);
+
+}
