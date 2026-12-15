@@ -116,7 +116,11 @@ throughout the development process.
 - **Bootstrap Icons:** visual icons and interface elements.
 - **Quarto and Reveal.js:** creating the technical presentation.
 
+---
+
 ### Documentation and Learning Resources
+
+I also used online documentation and tutorials to learn how to implement specific features.
 
 - **W3Schools – in particular Bootstrap 5 Grid:** reference for learning 
 how to organise content into responsive columns using Bootstrap.
@@ -167,8 +171,7 @@ required testing and problem-solving.
 
 ### Main Challenges
 
-- Adjusting image display across
-  different screen sizes.
+- Adjusting image display across different screen sizes.
 - Managing video timing in the carousels.
 - Fixing navigation issues on mobile devices.
 - Improving the consistency of page layouts.
