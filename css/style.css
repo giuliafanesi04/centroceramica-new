@@ -302,7 +302,7 @@ a.button:visited {
 
 /* RESPONSIVE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .hero {
         min-height: calc(100svh - 99px);
@@ -546,7 +546,7 @@ a.button:visited {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .opening-hours {
         margin-top: 25px;
@@ -700,7 +700,7 @@ a.button:visited {
 
 /* RESPONSIVE */
 
-@media (max-width: 767px) {
+@media (max-width: 800px) {
 
     .footer-container {
         padding-bottom: 35px;
@@ -789,7 +789,7 @@ a.button:visited {
 
 /* RESPONSIVE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .our-story {
         padding: 65px 7%;
@@ -992,7 +992,7 @@ a.button:visited {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .general-carousel-section .carousel-item img,
     .general-carousel-section .carousel-item video {
@@ -1122,7 +1122,7 @@ a.button:visited {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .collection-title {
         padding: 40px 7% 35px;
@@ -1220,7 +1220,7 @@ a.button:visited {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .brands-section {
         padding: 65px 5%;
@@ -1272,7 +1272,7 @@ a.button:visited {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
 
     .brands-section {
         padding: 65px 5%;

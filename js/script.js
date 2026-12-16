@@ -1,4 +1,6 @@
-
+// ===============
+// HAMBURGER MENU
+// ===============
 const hamburger = document.getElementById("hamburger");
 const closeMenu = document.getElementById("close-menu");
 const sideMenu = document.getElementById("side-menu");
